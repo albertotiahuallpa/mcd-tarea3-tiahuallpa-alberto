@@ -38,3 +38,6 @@ MCD_MUTANT=1 python -m unittest tests.test_metrics_utils
 
 Con la variable `MCD_MUTANT=1` la suite corre contra la versión con bug.
 Una suite correcta hace que **al menos un test falle** en este modo.
+
+test fallado por mutante: test_mae_basic_case
+Bug: el cálculo de mae omite el np.abs (valor absoluto), por lo que calcula el error promedio con signo en lugar del error absoluto medio.
